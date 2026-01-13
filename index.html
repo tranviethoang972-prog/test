@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 id="welcometext">Xin chào bạn đến với bộ pc</h1>
+
+    <div class="button" id="authbutton">
+        
+        <button onclick="showLogin()">Đăng nhập</button>
+        <button onclick="showRegister()">Đăng ký</button>
+
+
+    </div>
+
+
+
+    <button id="logoutBtn">Đăng xuất</button>
+
+    <div class="form" id="loginForm">
+        <h3>Đăng nhập</h3>
+        <input type="text" id="loginUser" placeholder="Tên đăng nhập">
+        <input type="password" id="loginPass" placeholder="Mật khẩu">
+        <button onclick="login()">Đăng nhập</button>
+        <p>Đã chưa có tài khoản? <span onclick="showLogin()">Đăng ký</span></p>
+    </div>
+
+    <div class="form" id="registerForm">
+            <h2>Đăng ký</h2>
+            <input type="text" id="registerUser" placeholder="Tên đăng nhập">
+            <input type="password" id="registerPass" placeholder="Mật khẩu">
+            <button onclick="register()">Đăng ký</button>
+            <p>Đã có tài khoản? 
+                <span onclick="showLogin()" >Đăng nhập</span>
+            </p>
+        </div>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
